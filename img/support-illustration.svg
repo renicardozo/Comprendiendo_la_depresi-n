@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" role="img" aria-labelledby="supportTitle">
+  <title id="supportTitle">Ilustración de manos unidas que simbolizan apoyo emocional</title>
+  <rect width="560" height="420" rx="32" fill="#ecfbf7" />
+  <path d="M150 240c32-28 74-36 112-22 44 16 76 56 84 104 8 42-6 88-34 115-26 25-66 32-102 18-40-16-68-55-75-97-6-34-2-71 15-118z" fill="#fff" stroke="#7bd7c3" stroke-width="12" />
+  <path d="M310 240c-30-30-70-38-108-24-47 17-78 58-83 108-4 34 5 73 22 100 24 36 70 50 112 32 35-15 60-48 64-87 4-33-4-70-21-129z" fill="#dff7ff" />
+  <path d="M140 214c32 24 76 26 110 4 40-26 72-18 98 18" fill="none" stroke="#5ea5d8" stroke-width="16" stroke-linecap="round" />
+  <path d="M170 320c38-40 74-68 112-82" fill="none" stroke="#5ea5d8" stroke-width="18" stroke-linecap="round" />
+  <path d="M250 200c24-22 54-18 76 7 26 28 26 74 0 103-21 26-54 34-81 18" fill="#ffffff" />
+  <path d="M250 200c24-22 54-18 76 7 26 28 26 74 0 103-21 26-54 34-81 18" fill="none" stroke="#7bd7c3" stroke-width="12" />
+  <circle cx="310" cy="300" r="18" fill="#7bd7c3" />
+  <circle cx="320" cy="305" r="8" fill="#ffffff" />
+  <path d="M380 86c18 0 32 14 32 32v60H148v-64c0-18 14-32 32-32h200z" fill="#fff" />
+  <path d="M378 98c12 0 22 10 22 22v46H158v-47c0-12 10-22 22-22h198z" fill="#a3dcf1" opacity="0.85" />
+</svg>

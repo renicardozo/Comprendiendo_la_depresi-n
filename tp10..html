@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comprendiendo la Depresión</title>
+    <link rel="stylesheet" href="tp10style.css">
+</head>
+<body>
+    <!-- Navegación fija principal -->
+    <header class="site-header">
+        <nav class="navbar" aria-label="Navegación principal">
+            <a href="#hero" class="logo">Salud Mental</a>
+            <input type="checkbox" id="menu-toggle" class="menu-checkbox" hidden>
+            <label for="menu-toggle" class="menu-toggle" aria-controls="menu-list">Menú</label>
+            <ul class="menu" id="menu-list">
+                <li><a href="#hero">Inicio</a></li>
+                <li><a href="#que-es">Qué es</a></li>
+                <li><a href="#historia">Historia</a></li>
+                <li><a href="#sintomas">Síntomas</a></li>
+                <li><a href="#tratamientos">Tratamientos</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <div class="hero-content">
+                <p class="eyebrow">Cuidado emocional</p>
+                <h1>Comprendiendo la Depresión</h1>
+                <p class="hero-text">Información, apoyo y esperanza para quienes enfrentan este desafío.</p>
+                <a class="btn btn-primary" href="#que-es">Explorar información</a>
+            </div>
+            <div class="hero-illustration">
+                <img src="img/rene sad.jfif" alt="Rene triste" />
+            </div>
+        </section>
+
+        <!-- ¿Qué es la depresión? -->
+        <section class="section" id="que-es">
+            <div class="content-grid">
+                <div>
+                    <span class="section-label">¿Qué es?</span>
+                    <h2>¿Qué es la depresión?</h2>
+                    <p>La depresión es un trastorno del estado de ánimo que afecta el pensamiento, las emociones, el comportamiento y la energía. No es simplemente tristeza; es una condición médica real que puede interferir con las actividades diarias y la calidad de vida.</p>
+                    <p>Mientras que la tristeza temporal se reduce con el tiempo y apoyos cercanos, la depresión clínica persiste y requiere atención profesional. Sus causas pueden incluir factores biológicos, psicológicos y sociales.</p>
+                    <div class="section-illustration-group">
+                        <figure class="section-illustration video-folder">
+                            <video src="img/queen blackwell.mp4" controls loop autoplay muted playsinline>
+                                Tu navegador no soporta videos HTML5.
+                            </video>
+                            <figcaption>Video explicativo en reproducción continua</figcaption>
+                        </figure>
+                    </div>
+                </div>
+                <aside class="info-box" aria-label="Impacto social de la depresión">
+                    <h3>Impacto en la sociedad</h3>
+                    <ul>
+                        <li>Más de 300 millones de personas viven con depresión en el mundo.</li>
+                        <li>Es una de las principales causas de discapacidad a nivel global.</li>
+                        <li>El apoyo temprano mejora el pronóstico y la recuperación.</li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <!-- Historia de la depresión -->
+        <section class="section section-light" id="historia">
+            <span class="section-label">Historia</span>
+            <h2>Línea del tiempo: de la melancolía al cuidado moderno</h2>
+            <div class="timeline-grid">
+                <article class="timeline-item">
+                    <h3>Antigua Grecia</h3>
+                    <p>Filósofos como Hipócrates describieron la melancolía como un estado asociado al "bilis negra" y emociones profundas.</p>
+                </article>
+                <article class="timeline-item">
+                    <h3>Edad Media</h3>
+                    <p>La melancolía se vinculó con desequilibrios corporales y se veía como una condición personal y social.</p>
+                </article>
+                <article class="timeline-item">
+                    <h3>Siglo XIX</h3>
+                    <p>El término "depresión" comenzó a usarse en medicina para describir estados prolongados de abatimiento y fatiga.</p>
+                </article>
+                <article class="timeline-item">
+                    <h3>Actualidad</h3>
+                    <p>La comprensión médica integra biología, psicología y contexto social. El tratamiento se orienta a la salud integral y el apoyo.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Síntomas más comunes -->
+        <section class="section" id="sintomas">
+            <span class="section-label">Síntomas</span>
+            <h2>Síntomas más comunes</h2>
+            <div class="image-banner" style="text-align:center; margin:1rem 0;">
+                <img src="img/bob esponja traste.jfif" alt="Bob Esponja" style="width:100%; max-width:420px; height:auto; display:inline-block;" />
+            </div>
+            <div class="card-grid">
+                <article class="feature-card">
+                    <div class="icon">💙</div>
+                    <h3>Emocionales</h3>
+                    <p>Tristeza persistente, irritabilidad, pérdida de interés o sensación de vacío.</p>
+                </article>
+                <article class="feature-card">
+                    <div class="icon">🧠</div>
+                    <h3>Cognitivos</h3>
+                    <p>Dificultad para concentrarse, pensamientos negativos, indecisión y sentimiento de culpa.</p>
+                </article>
+                <article class="feature-card">
+                    <div class="icon">🌿</div>
+                    <h3>Físicos</h3>
+                    <p>Cansancio, cambios en el sueño, apetito alterado y dolores sin causa aparente.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Tratamientos disponibles -->
+        <section class="section section-light" id="tratamientos">
+            <span class="section-label">Tratamiento</span>
+            <h2>Tratamientos disponibles</h2>
+            <div class="treatment-grid">
+                <article class="treatment-card">
+                    <h3>Psicoterapia</h3>
+                    <p>Sesiones con profesionales que ayudan a identificar patrones emocionales y estratégicamente crear cambios positivos.</p>
+                </article>
+                <article class="treatment-card">
+                    <h3>Terapia cognitivo-conductual</h3>
+                    <p>Enfocada en modificar pensamientos y conductas que mantienen el malestar, mejorando la autorregulación.</p>
+                </article>
+                <article class="treatment-card">
+                    <h3>Medicación antidepresiva</h3>
+                    <p>Puede ser necesaria cuando hay desequilibrios químicos; siempre con seguimiento médico y acompañamiento psicológico.</p>
+                </article>
+                <article class="treatment-card">
+                    <h3>Ejercicio físico</h3>
+                    <p>Actividad regular que mejora el estado de ánimo, el sueño y la energía a través de la liberación de endorfinas.</p>
+                </article>
+                <article class="treatment-card">
+                    <h3>Hábitos saludables</h3>
+                    <p>Rutinas de descanso, alimentación equilibrada y autocuidado contribuyen a una base estable para la recuperación.</p>
+                </article>
+                <article class="treatment-card">
+                    <h3>Red de apoyo</h3>
+                    <p>Familia, amigos y grupos de apoyo ofrecen contención, validación y motivación durante el proceso.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Consejos de aliento y apoyo -->
+        <section class="section" id="consejos">
+            <span class="section-label">Apoyo</span>
+            <h2>Consejos de aliento y apoyo emocional</h2>
+            <div class="encouragement-grid">
+                <article class="encouragement-card">
+                    <h3>Reconoce tu valentía</h3>
+                    <p>Buscar información y apoyo es un paso valiente. Estás permitiendo que tu bienestar tenga prioridad.</p>
+                </article>
+                <article class="encouragement-card">
+                    <h3>Habla con alguien de confianza</h3>
+                    <p>Compartir cómo te sientes puede aliviar la carga y ayudarte a encontrar acompañamiento humano.</p>
+                </article>
+                <article class="encouragement-card">
+                    <h3>Busca ayuda profesional</h3>
+                    <p>Un especialista puede ofrecer diagnóstico, herramientas y un plan de apoyo adaptado a tus necesidades.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Historias de superación personal -->
+        <section class="section section-light" id="historias">
+            <span class="section-label">Historias</span>
+            <h2>Historias de superación personal</h2>
+            <div class="testimonial-grid">
+                <article class="testimonial-card">
+                    <div class="profile-circle" aria-hidden="true">A</div>
+                    <h3>Ana</h3>
+                    <p>"Encontré fuerzas pequeñas cada día y, con ayuda profesional, volví a disfrutar actividades que pensé que había perdido."</p>
+                </article>
+                <article class="testimonial-card">
+                    <div class="profile-circle" aria-hidden="true">L</div>
+                    <h3>Luis</h3>
+                    <p>"Aprendí a reconocer mis pensamientos negativos y a celebrar los avances, incluso cuando eran muy sutiles."</p>
+                </article>
+                <article class="testimonial-card">
+                    <div class="profile-circle" aria-hidden="true">M</div>
+                    <h3>María</h3>
+                    <p>"El camino fue difícil, pero con paciencia y apoyo, cada paso me acercó a una rutina más calmada y esperanzadora."</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Recursos de ayuda -->
+        <section class="section" id="recursos">
+            <span class="section-label">Recursos</span>
+            <h2>Recursos de ayuda</h2>
+            <figure class="section-illustration">
+                <img src="img/patricio drogado.jfif" alt="Patricio" />
+            </figure>
+            <div class="resources-grid">
+                <article class="resource-card">
+                    <h3>Organizaciones</h3>
+                    <ul>
+                        <li><a href="#" aria-label="Enlace simulado a organización de salud mental">Centro de apoyo emocional</a></li>
+                        <li><a href="#" aria-label="Enlace simulado a organización de salud mental">Red de salud mental local</a></li>
+                    </ul>
+                </article>
+                <article class="resource-card">
+                    <h3>Recomendaciones</h3>
+                    <p>Si notas cambios persistentes en tu ánimo, busca un profesional de la salud mental para obtener orientación y cuidado.</p>
+                </article>
+                <aside class="emergency-card" aria-label="Información de emergencia">
+                    <h3>Información de emergencia</h3>
+                    <p>En caso de crisis, contacta a servicios de emergencia o una línea de apoyo nacional. Tu seguridad es lo más importante.</p>
+                </aside>
+            </div>
+        </section>
+
+        <!-- Preguntas frecuentes -->
+        <section class="section section-dark" id="faq">
+            <span class="section-label">FAQ</span>
+            <h2>Preguntas frecuentes</h2>
+            <div class="accordion">
+                <div class="accordion-item">
+                    <input type="checkbox" id="faq1">
+                    <label for="faq1">¿La depresión tiene cura?</label>
+                    <div class="accordion-panel">
+                        <p>La depresión puede gestionarse con tratamiento adecuado y apoyo. Muchas personas logran mejorar su calidad de vida, aunque el camino de recuperación puede variar.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <input type="checkbox" id="faq2">
+                    <label for="faq2">¿Cómo puedo ayudar a un familiar?</label>
+                    <div class="accordion-panel">
+                        <p>Escucha sin juzgar, respeta su proceso y acompáñalo en la búsqueda de ayuda profesional. Ofrece apoyo constante y valora sus necesidades.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <input type="checkbox" id="faq3">
+                    <label for="faq3">¿Cuándo debo buscar ayuda profesional?</label>
+                    <div class="accordion-panel">
+                        <p>Si los síntomas persisten más de dos semanas, afectan tu funcionamiento diario o te generan angustia, es recomendable hablar con un especialista.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="site-footer">
+        <p>Hay esperanza y apoyo disponible. Tu bienestar importa.</p>
+        <div class="footer-meta">
+            <span>© 2026 Comprendiendo la Depresión</span>
+            <div class="social-links" aria-label="Redes sociales simuladas">
+                <a href="#" aria-label="Enlace simulado a red social">Instagram</a>
+                <a href="#" aria-label="Enlace simulado a red social">Twitter</a>
+                <a href="#" aria-label="Enlace simulado a red social">Facebook</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
